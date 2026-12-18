@@ -1,0 +1,21 @@
+time,latitude,longitude,mag,depth_km,place,dataset_note
+2026-12-17T08:12:00Z,35.68,139.69,4.8,10.0,"Near Tokyo, Japan",Illustrative sample record - not an official earthquake catalog
+2026-12-16T21:40:00Z,-3.12,142.45,5.2,35.0,Papua New Guinea,Illustrative sample record - not an official earthquake catalog
+2026-12-16T14:05:00Z,36.2,70.8,4.5,180.0,"Hindu Kush region, Afghanistan",Illustrative sample record - not an official earthquake catalog
+2026-12-15T09:30:00Z,19.42,-155.29,3.7,8.0,"Hawaii, United States",Illustrative sample record - not an official earthquake catalog
+2026-12-14T18:22:00Z,-15.3,-173.1,5.6,22.0,Tonga region,Illustrative sample record - not an official earthquake catalog
+2026-12-14T03:11:00Z,38.1,38.6,4.1,12.0,Eastern Turkey,Illustrative sample record - not an official earthquake catalog
+2026-12-13T11:55:00Z,28.7,84.9,4.3,15.0,Nepal,Illustrative sample record - not an official earthquake catalog
+2026-12-12T22:16:00Z,-6.8,129.4,5.0,90.0,"Banda Sea, Indonesia",Illustrative sample record - not an official earthquake catalog
+2026-12-12T07:45:00Z,37.5,142.2,4.6,30.0,"Off east coast of Honshu, Japan",Illustrative sample record - not an official earthquake catalog
+2026-12-11T16:02:00Z,40.2,20.1,3.9,10.0,Albania,Illustrative sample record - not an official earthquake catalog
+2026-12-10T05:18:00Z,-20.1,-70.4,4.7,45.0,Northern Chile,Illustrative sample record - not an official earthquake catalog
+2026-12-09T19:37:00Z,23.8,121.1,4.2,18.0,Taiwan,Illustrative sample record - not an official earthquake catalog
+2026-12-08T13:28:00Z,14.6,-92.3,4.9,60.0,Offshore Guatemala,Illustrative sample record - not an official earthquake catalog
+2026-12-07T02:50:00Z,39.0,-120.0,5.1,7.0,"Central California, United States",Illustrative sample record - not an official earthquake catalog
+2026-12-06T12:14:00Z,-4.5,101.2,5.4,25.0,"Southern Sumatra, Indonesia",Illustrative sample record - not an official earthquake catalog
+2026-12-05T20:09:00Z,31.6,131.4,4.0,40.0,"Kyushu, Japan",Illustrative sample record - not an official earthquake catalog
+2026-12-04T06:33:00Z,-1.2,120.1,4.8,20.0,"Sulawesi, Indonesia",Illustrative sample record - not an official earthquake catalog
+2026-12-03T17:44:00Z,33.9,59.2,4.4,10.0,Eastern Iran,Illustrative sample record - not an official earthquake catalog
+2026-12-02T08:25:00Z,-8.9,157.3,5.3,55.0,Solomon Islands,Illustrative sample record - not an official earthquake catalog
+2026-12-01T23:07:00Z,42.7,143.0,4.1,35.0,"Hokkaido, Japan",Illustrative sample record - not an official earthquake catalog
